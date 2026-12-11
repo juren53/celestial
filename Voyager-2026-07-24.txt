@@ -1,0 +1,25 @@
+juren@jaus-e6410-141:~$ cd Projects/celestial/
+juren@jaus-e6410-141:~/Projects/celestial$ p voyager.py 
+Voyager 1 Probe Details:
+Heliocentric Speed: 38210 mph
+Heliocentric Speed: 17.08 km/s
+Years in Space: 49
+Estimated Total Distance Traveled: 26.41 billion km
+Light Time from Earth: 23 hours 39 minutes 9 seconds
+Current position above Kansas City:
+  Altitude: 61.45° (61.45 degrees above horizon)
+  Azimuth: 156.36° (SSE)
+  Constellation: Ophiuchus
+
+
+Voyager 2 Probe Details:
+Heliocentric Speed: 35000 mph
+Heliocentric Speed: 15.65 km/s
+Years in Space: 49
+Estimated Total Distance Traveled: 24.19 billion km
+Light Time from Earth: 19 hours 46 minutes 45 seconds
+Current position above Kansas City:
+  Altitude: -19.01° (-19.01 degrees above horizon)
+  Azimuth: 153.76° (SSE)
+  Constellation: Pavo
+
